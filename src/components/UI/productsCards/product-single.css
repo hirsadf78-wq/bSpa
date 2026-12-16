@@ -1,0 +1,145 @@
+ .productss{
+    
+    width: 100%;
+    height: auto;
+    display: flex;
+    /* border: 1px solid red; */
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+
+}
+/* ***********1 تصویری **************** */
+.productss > .product{
+    width:350px;
+    height: 420px;
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    justify-self: center;
+    background: #fefeff;
+    padding: 5px;
+    margin-top: 20px;
+
+}
+ .productss > .product > img{
+    width: 95%;
+    height: 75%;
+    background: #131921;
+    align-self: center;
+    /* border: 1px solid red; */
+    cursor: pointer;
+}
+.productss > .product > h3{
+    text-align: left;
+    margin:auto 10px;
+    font-size: 22px;
+    /* border: 1px solid red; */
+}
+.productss > .product > a{
+    text-align: left;
+    /* margin-left: 10px; */
+    font-size: 15px;
+    text-decoration: none;
+    /* border: 1px solid red; */
+    margin:auto 10px ;
+}
+/* ***********4 تصویری **************** */ 
+
+ .productss > .product > .mainDivInProduct{
+    width: 95%;
+    height: 75%;
+    /* background: #131921; */
+    align-self: center;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    flex-flow: row wrap;
+}
+ .productss > .product > .mainDivInProduct > div{
+    width: 45%;
+    height: 40%;
+    /* border: 1px solid red; */
+    margin-top: 15px;
+    
+}
+ .productss > .product > .mainDivInProduct > div > img{
+    width: 100%;
+    height: 80%;
+    cursor: pointer; 
+}
+ .productss > .product > .mainDivInProduct > div > a{
+    width: 100%;
+    /* border: 1px solid red; */
+    font-size: 14px;
+    
+}
+/* ***********1 تصویر اصلی با سه کوچک**************** */ 
+
+ .productss > .product > .mainDivInProduct3{
+    width: 95%;
+    height: 75%;
+    /* background: #131921; */
+    align-self: center;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    flex-flow: row wrap;
+}
+
+ .productss > .product > .mainDivInProduct3 > div{
+    width: 32%;
+    height: 40%;
+    /* border: 1px solid red; */
+    margin-top: 15px;
+    
+}
+ .productss > .product > .mainDivInProduct3 > .pic1InDiv{
+    width: 100%;
+    height: 50%;
+    /* border: 1px solid red; */
+    margin-top: 15px;
+    
+}
+
+ .productss > .product > .mainDivInProduct3 > div > img{
+    width: 100%;
+    height: 80%;
+    cursor: pointer; 
+}
+ .productss > .product > .mainDivInProduct3 > div > a{
+    width: 100%;
+    /* border: 1px solid red; */
+    font-size: 14px;
+    
+}
+ @media screen and (max-width:732px) {
+    .productss > .product{
+            width: 300px;
+            height: 370px;
+
+    }
+}
+ @media screen and (max-width:630px) {
+    .productss > .product{
+            width: 250px;
+            height: 340px;
+
+    }
+ }
+ @media screen and (max-width:599px) {
+    .productss > .product{
+            width: 70%;
+            height: 450px;
+
+    }
+ }
+  @media screen and (max-width:526px) {
+    .productss > .product{
+            width: 80%;
+            height: 420px;
+
+    }
+ }
+

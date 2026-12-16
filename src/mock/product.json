@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "title": "Electronic Mobile",
+    "price": 1500,
+    "review": "Smart mobile phone with 2 free SIM cards and 2 white cases.",
+    "category": "mobile",
+    "rating": 4.5,
+    "stock": 25,
+    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+  },
+  {
+    "id": 2,
+    "title": "Electronic 2Sider Mobile",
+    "price": 2000,
+    "review": "Modern dual SIM mobile phone with premium accessories.",
+    "category": "mobile",
+    "rating": 4.2,
+    "stock": 18,
+    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 3,
+    "title": "Light Blue Laptop",
+    "price": 5500,
+    "review": "Lightweight laptop suitable for everyday work and entertainment.",
+    "category": "laptop",
+    "rating": 4.8,
+    "stock": 12,
+    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 4,
+    "title": "Gaming Laptop",
+    "price": 7800,
+    "review": "Powerful laptop designed for gaming and professional applications.",
+    "category": "laptop",
+    "rating": 4.7,
+    "stock": 8,
+    "images": ["71agPjqADHL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 5,
+    "title": "Premium Smartphone",
+    "price": 3200,
+    "review": "Premium smartphone with modern design and excellent performance.",
+    "category": "mobile",
+    "rating": 4.6,
+    "stock": 30,
+    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 6,
+    "title": "Office Accessories Set",
+    "price": 450,
+    "review": "Useful office accessories for everyday productivity.",
+    "category": "accessories",
+    "rating": 4.1,
+    "stock": 40,
+    "images": ["71qcoYgEhzL._SX3000_.jpg", "54481.png"]
+  },
+  {
+    "id": 7,
+    "title": "Wireless Accessories",
+    "price": 650,
+    "review": "Modern accessories with a practical and compact design.",
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 22,
+    "images": ["71ROLBmB4AL._SX3000_.jpg", "71ROLBmB4AL._SX3000_(1).jpg"]
+  },
+  {
+    "id": 8,
+    "title": "Mobile Phone Case",
+    "price": 120,
+    "review": "Protective phone case with a stylish appearance.",
+    "category": "accessories",
+    "rating": 4.0,
+    "stock": 60,
+    "images": ["81zapIRGWBL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+  },
+  {
+    "id": 9,
+    "title": "Business Laptop",
+    "price": 6200,
+    "review": "Reliable laptop for business, office and professional tasks.",
+    "category": "laptop",
+    "rating": 4.5,
+    "stock": 15,
+    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71agPjqADHL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 10,
+    "title": "Portable Smartphone",
+    "price": 1800,
+    "review": "Affordable smartphone with practical everyday features.",
+    "category": "mobile",
+    "rating": 3.9,
+    "stock": 35,
+    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 11,
+    "title": "Gaming Accessories",
+    "price": 850,
+    "review": "Accessories for an improved gaming experience.",
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 19,
+    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 12,
+    "title": "Modern Laptop",
+    "price": 4900,
+    "review": "Modern laptop for students and everyday computer users.",
+    "category": "laptop",
+    "rating": 4.2,
+    "stock": 10,
+    "images": ["71ej9uEjGJL._AC_SY200_.jpg", "71qcoYgEhzL._SX3000_.jpg"]
+  },
+  {
+    "id": 13,
+    "title": "Mobile Pro Max",
+    "price": 4200,
+    "review": "High-performance smartphone with premium features.",
+    "category": "mobile",
+    "rating": 4.9,
+    "stock": 7,
+    "images": ["81qsstEtrgL._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 14,
+    "title": "School Supplies Kit",
+    "price": 300,
+    "review": "Useful supplies for school, university and studying.",
+    "category": "stationery",
+    "rating": 4.3,
+    "stock": 50,
+    "images": ["54481.png", "71ROLBmB4AL._SX3000_.jpg"]
+  },
+  {
+    "id": 15,
+    "title": "Laptop Pro",
+    "price": 8900,
+    "review": "Professional laptop with advanced performance capabilities.",
+    "category": "laptop",
+    "rating": 4.8,
+    "stock": 6,
+    "images": ["71agPjqADHL._AC_SY200_.jpg", "51IFiSD+kCL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 16,
+    "title": "Budget Smartphone",
+    "price": 1100,
+    "review": "Budget-friendly mobile phone for daily communication.",
+    "category": "mobile",
+    "rating": 3.8,
+    "stock": 42,
+    "images": ["61Yx5-N155L._SX3000_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+  },
+  {
+    "id": 17,
+    "title": "Computer Accessories",
+    "price": 550,
+    "review": "Essential accessories for your computer setup.",
+    "category": "accessories",
+    "rating": 4.1,
+    "stock": 28,
+    "images": ["71ROLBmB4AL._SX3000_.jpg", "71ROLBmB4AL._SX3000_(1).jpg"]
+  },
+  {
+    "id": 18,
+    "title": "Student Laptop",
+    "price": 3800,
+    "review": "Affordable laptop for students and educational activities.",
+    "category": "laptop",
+    "rating": 4.4,
+    "stock": 20,
+    "images": ["71FVbHHW+AL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 19,
+    "title": "Smart Mobile Plus",
+    "price": 2600,
+    "review": "Stylish smartphone with useful features and modern technology.",
+    "category": "mobile",
+    "rating": 4.5,
+    "stock": 14,
+    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 20,
+    "title": "Office Equipment Bundle",
+    "price": 950,
+    "review": "A practical bundle of office and everyday accessories.",
+    "category": "stationery",
+    "rating": 4.2,
+    "stock": 32,
+    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+  },
+  {
+    "id": 21,
+    "title": "Smartphone X",
+    "price": 2900,
+    "review": "Modern smartphone with smooth performance and stylish design.",
+    "category": "mobile",
+    "rating": 4.4,
+    "stock": 16,
+    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 22,
+    "title": "Ultra Gaming Laptop",
+    "price": 9500,
+    "review": "High-performance laptop for gaming and demanding applications.",
+    "category": "laptop",
+    "rating": 4.9,
+    "stock": 5,
+    "images": ["71agPjqADHL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 23,
+    "title": "Mobile Starter Pack",
+    "price": 1750,
+    "review": "Complete mobile package for everyday smartphone users.",
+    "category": "mobile",
+    "rating": 4.1,
+    "stock": 24,
+    "images": ["81zapIRGWBL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+  },
+  {
+    "id": 24,
+    "title": "Laptop Accessories Kit",
+    "price": 750,
+    "review": "Useful accessories to improve your laptop experience.",
+    "category": "accessories",
+    "rating": 4.3,
+    "stock": 33,
+    "images": ["71ROLBmB4AL._SX3000_.jpg", "54481.png"]
+  },
+  {
+    "id": 25,
+    "title": "Professional Notebook",
+    "price": 650,
+    "review": "Practical stationery for office work and note-taking.",
+    "category": "stationery",
+    "rating": 4.0,
+    "stock": 45,
+    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+  },
+  {
+    "id": 26,
+    "title": "Compact Mobile",
+    "price": 1350,
+    "review": "Compact and affordable smartphone for daily use.",
+    "category": "mobile",
+    "rating": 3.9,
+    "stock": 29,
+    "images": ["71GP1cZneBL._AC_SY200_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+  },
+  {
+    "id": 27,
+    "title": "Business Laptop Plus",
+    "price": 7200,
+    "review": "Reliable computer for professional and business activities.",
+    "category": "laptop",
+    "rating": 4.6,
+    "stock": 11,
+    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 28,
+    "title": "Gaming Setup Bundle",
+    "price": 1250,
+    "review": "A collection of accessories for a gaming setup.",
+    "category": "gaming",
+    "rating": 4.5,
+    "stock": 13,
+    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71ROLBmB4AL._SX3000_.jpg"]
+  },
+  {
+    "id": 29,
+    "title": "Everyday Smartphone",
+    "price": 2200,
+    "review": "Reliable smartphone for communication and entertainment.",
+    "category": "mobile",
+    "rating": 4.3,
+    "stock": 21,
+    "images": ["81qsstEtrgL._AC_SY200_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+  },
+  {
+    "id": 30,
+    "title": "Lightweight Laptop",
+    "price": 4600,
+    "review": "Lightweight laptop designed for portability and productivity.",
+    "category": "laptop",
+    "rating": 4.4,
+    "stock": 17,
+    "images": ["71FVbHHW+AL._AC_SY200_.jpg", "51IFiSD+kCL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 31,
+    "title": "Phone Protection Kit",
+    "price": 250,
+    "review": "Protective accessories for keeping your smartphone safe.",
+    "category": "accessories",
+    "rating": 4.2,
+    "stock": 55,
+    "images": ["81zapIRGWBL._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 32,
+    "title": "Student Smartphone",
+    "price": 1600,
+    "review": "Affordable smartphone suitable for students and beginners.",
+    "category": "mobile",
+    "rating": 4.0,
+    "stock": 38,
+    "images": ["61Yx5-N155L._SX3000_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 33,
+    "title": "Office Laptop",
+    "price": 5800,
+    "review": "Efficient laptop for office applications and multitasking.",
+    "category": "laptop",
+    "rating": 4.5,
+    "stock": 9,
+    "images": ["71ej9uEjGJL._AC_SY200_.jpg", "71agPjqADHL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 34,
+    "title": "Creative Accessories Pack",
+    "price": 480,
+    "review": "Creative accessories for personal and office projects.",
+    "category": "accessories",
+    "rating": 4.1,
+    "stock": 26,
+    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+  },
+  {
+    "id": 35,
+    "title": "Mobile Premium Edition",
+    "price": 3900,
+    "review": "Premium mobile phone for users who need advanced features.",
+    "category": "mobile",
+    "rating": 4.8,
+    "stock": 8,
+    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 36,
+    "title": "Gaming Computer Bundle",
+    "price": 2100,
+    "review": "Gaming accessories bundle for a better entertainment setup.",
+    "category": "gaming",
+    "rating": 4.6,
+    "stock": 12,
+    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71ROLBmB4AL._SX3000_.jpg"]
+  },
+  {
+    "id": 37,
+    "title": "Portable Laptop Pro",
+    "price": 6800,
+    "review": "Portable laptop with excellent productivity capabilities.",
+    "category": "laptop",
+    "rating": 4.7,
+    "stock": 7,
+    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+  },
+  {
+    "id": 38,
+    "title": "Mobile Essential Pack",
+    "price": 390,
+    "review": "Essential mobile accessories for everyday smartphone users.",
+    "category": "accessories",
+    "rating": 4.2,
+    "stock": 41,
+    "images": ["81qsstEtrgL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+  },
+  {
+    "id": 39,
+    "title": "Premium Office Set",
+    "price": 1150,
+    "review": "Premium office equipment for a comfortable workspace.",
+    "category": "stationery",
+    "rating": 4.5,
+    "stock": 18,
+    "images": ["54481.png", "71ROLBmB4AL._SX3000_.jpg"]
+  },
+  {
+    "id": 40,
+    "title": "Ultimate Smartphone",
+    "price": 5200,
+    "review": "Advanced smartphone with premium design and modern technology.",
+    "category": "mobile",
+    "rating": 4.9,
+    "stock": 4,
+    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+  }
+]

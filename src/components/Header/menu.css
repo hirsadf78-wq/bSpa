@@ -1,0 +1,101 @@
+ .blackVview{
+                width: 100%;
+            background: rgba(0, 0, 0, 0.7);                
+                height: 100vh;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 30;
+            visibility: hidden;
+            display: flex;
+
+            }
+           .withoutColorClose{
+            /* border: 1px solid red; */
+            flex-grow: 2;
+           }
+             .blackVview > .menuBurger{
+                width: 300px;
+                height: 100vh;
+                background: white;
+                transition: 0.3s;
+                position: relative;
+                left: -400px;
+                transition: 0.5s;
+                
+             }
+             .blackVview > .menuBurger > .top{
+                display: flex;
+                height: 55px;
+                background: #232f3e;
+                justify-content: center;
+                cursor: pointer;
+             }
+             .blackVview > .menuBurger > .top >.toTopPro{
+                /* border: 1px solid red; */
+                width: 250px;
+                display: flex;
+                align-items: center;
+             }
+              .blackVview > .menuBurger > .top >.toTopPro > img{
+                
+                width: 25px;
+             }
+             .blackVview > .menuBurger > .top >.toTopPro > .close{
+                
+                width: 45px;
+                position: relative;
+                left: 100px;
+                cursor: pointer;
+             }
+              .blackVview > .menuBurger > .top >.toTopPro > a{
+                
+                color: white;
+                font-size: 20px;
+                margin-left: 10px;
+             }
+             .blackVview > .menuBurger > .bottom{
+                
+                width: 100%;
+                height: 675px;
+                /* border: 1px solid red; */
+                display: flex;
+                flex-flow: column;
+                overflow: hidden;
+                
+
+             }
+               .blackVview > .menuBurger > .bottom > .divInfor{
+                
+                width: 88%;
+                height: 300px;
+                /* border: 1px solid red; */
+                border-bottom: 1px solid rgb(123, 120, 120);
+                display: flex;
+                flex-flow: row wrap;
+                margin: 0 auto;
+                font-size: 15px;
+               
+             }
+              .blackVview > .menuBurger > .bottom > .divInfor > div{
+                /* border: 1px solid red; */
+                width: 90%;
+                display: flex;
+                flex-flow: row wrap;
+                margin: 0 auto;
+                
+
+              }
+             .blackVview > .menuBurger > .bottom > .divInfor > div> div{
+                width: 100%;
+                /* border: 1px solid red; */
+                height: 45px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                
+                
+             }
+             .blackVview > .menuBurger > .bottom > .divInfor > div> div > img{
+                width: 20px;
+             }

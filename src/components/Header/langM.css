@@ -1,0 +1,60 @@
+            #langM{
+                width: 240px ;
+                height: 490px;
+                background: white;
+                border-radius: 5px;
+                position: absolute;
+                top: 50px;
+                right: 200px;
+                padding: 14px 14px 10px ;
+                z-index: 30;
+                visibility: hidden;
+                opacity: 0;
+                transition: 0.5s;
+            }
+              #langM > .langBox{
+                /* border: 1px solid red; */
+                width: 210.400px ;
+                height: 451px;
+                color: rgb(70, 69, 69);
+                padding: 0;
+                margin: 0;
+                font-size: 14px;
+                display: flex;
+                flex-flow: column;
+                
+              }
+              #langM > .langBox > li:hover{
+                color: rgb(214, 122, 3);
+                text-decoration:underline;
+              }  
+               #langM > .langBox > li{
+                
+                height: 30px;
+                /* border: 1px solid red; */
+                display: flex;
+                align-items: center;
+                text-indent: 5px;
+                margin-top: 5px;
+                justify-self: flex-end;
+
+               }
+                #langM > .langBox > li >span{
+                    display: flex;
+                    border: 1px solid rgb(78, 76, 76);
+                    border-radius: 100%;
+                    width: 18px;
+                    height: 18px;
+                    cursor: pointer;
+                    align-items: center;
+                    justify-content: center;
+                }
+                #langM > .langBox > li >span > .orang,.orangeFix{
+                    display: inline-block;
+                    background: rgb(238, 158, 7);
+                    border-radius: 100%;
+                    width: 7px;
+                    height: 7px;
+                    
+                }
+                #langM > .langBox > hr{width: 90%;}

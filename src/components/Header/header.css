@@ -1,0 +1,380 @@
+        @font-face{
+            src: url(/src/assets/font/Amazon\ Ember.ttf);
+            font-family: siu;
+        }
+        html{
+          scroll-behavior: smooth;
+        }
+        *{
+            box-sizing: border-box;
+        }
+        
+        body{
+            margin: 0;
+            font-family: siu;
+            background: #e3e6e6;
+        }
+        #header{
+            width: 100%;
+            height: 130px;
+            /* border: 1px solid red; */
+            
+        }
+        /* ****************top************* */
+         #header > #top{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            background: #131921;
+            flex-wrap: wrap;
+            width: 100%;
+            height: 75%;
+            /* border: 1px solid rgb(12, 166, 99); */
+        }
+         #header > #top > .logo{
+            display: flex;
+            align-items: center;
+            width: 100px;
+            min-width: 100px;
+            height: 50%;
+            margin: 0 20px;
+         }
+          #header > #top > .logo >img{
+            display: block;
+            width: 100%;
+            height: 100%;
+            /* margin-top: 15px; */
+         }
+            #header > #top > .deliver {
+          width: 200px;
+          height: 100%;
+          /* margin: 0 10px; */
+          color: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+      }
+       #header > #top > .deliver > div{
+        /* border: 1px solid red; */
+        width: 70%;
+       }
+            #header > #top > .deliver img {
+                width: 15px;
+                height: auto;  
+                margin-right: 5px;
+              }
+            #header > #top > .deliver  h5,
+            #header > #top > .deliver  h3 {
+                margin: 0;
+            }
+            #header > #top > .deliver h5 {
+                font-size: 14px;
+                white-space: nowrap;
+            }
+            #header > #top > .deliver h3 {
+                font-size: 13px;
+            }
+            #header > #top > div:hover:not(.search){
+                border: 2px solid rgb(171, 176, 176);
+            }
+             /* ****search********* */
+            
+            #header > #top > .search{
+                width: 100%;
+                height: 40%;
+                /* margin: 0 20px; */
+                margin-left: 10px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                border-radius: 1px;
+                font-size: 12px;
+            }
+             #header > #top > .search > .cat{
+                width: 50px;
+                height: 100%;
+                background: #d4d4d4;
+                display: flex;
+                align-items: center;
+                padding: 0 5px;
+                border-radius: 4px 0 0 4px;
+                color: grey;
+             }
+              #header > #top > .search > .cat > img{
+                width: 7px;
+                height: auto;
+                margin-left: 5px;
+             }
+             #header > #top > .search > .submit{
+                width: 50px;
+                height: 100%;
+                background: #febd69;
+                border-radius: 0 4px 4px 0;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+             }
+           
+              #header > #top > .search > .submit > img{
+                width: 20px;
+                height: auto;
+             }
+              #header > #top > .search > .input{
+                width: 100%;
+                height: 100%;
+                border: none;
+                outline: none;
+                padding-left: 10px;
+              }
+              #header > #top >.Lan{
+                width: 200px;
+                height: 100%;
+                margin: 0 10px;
+                color: white;
+                display: flex;
+                flex-flow: row nowrap;
+                align-items: center;
+                justify-content: center;
+                
+              }
+              #header > #top >.Lan > img{
+                width: 20px;
+                height: auto;
+                margin-right: 5px;
+                
+              }
+              #header > #top >.Lan > div > img{
+                width: 7px;
+                height: auto;
+                margin-left: -5px;
+                
+              }
+              #header > #top >.sing{
+                width: 100px;
+                height: 50%;
+                margin: 0 10px 0 auto;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-flow: column;
+              }
+               #header > #top >.sing > div{
+                font-size: 12px;
+                }
+              #header > #top >.sing > .accList > img{
+                width: 7px;
+                height: auto;
+                margin-left: -5px;
+              }
+               #header > #top >.order{
+                width: 100px;
+                height: 100%;
+                margin: 0 5px;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-flow: column;
+                font-size: 15px;
+               }
+               #header > #top >.cart{
+                width: 100px;
+                min-width: 100px;
+                height: 50%;
+                margin: 0 10px;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-left: -10px;
+               }
+               #header > #top >.cart >img{
+                width: 75%;
+                height: auto;
+               }
+        #bottom{
+            width: 100%;
+            height: 25%; 
+            /* background: #232f3e; */
+            background: #131921;
+            /* border: 1px solid rgb(22, 82, 155) */
+        }
+        #bottom > ul,#top > ul{
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 15px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            padding-left: 20px;  
+            /* border: 1px solid red; */
+        }
+        #top > ul{
+          width: 7%;
+          height: 50%;
+        }
+         #bottom > ul > li,#top > ul > li{
+            color: white;
+            height: 100%;
+            font-size: 14px;
+            cursor: pointer;
+           border:2px solid transparent; 
+         }
+         #bottom > ul > li:hover,#top > ul > li:hover{
+           border:2px solid rgb(171, 176, 176); 
+         }
+         #bottom > ul > li > img,#top > ul > li > img{
+            width: 20px;
+            height: auto;
+         }
+         #bottom > ul > li,#top > ul > li{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .headerDeskTop{
+            display: none !important;
+        }
+        .deliverr{
+            /* border: 1px solid red; */
+            width: 100%;
+            height: 40px;
+            background: #232f3e;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        .deliverr > img{
+            height: 50%;
+            width: 20px;
+            margin-left: 10px;
+            margin-right: 5px;
+        }
+        .deliverr > div{
+          display: flex;
+          color: white;
+          font-size: 15px;
+          gap: 5px;
+        }
+        /* .deliver > div > h5,.deliver > div > h3{
+            margin: 0;
+            color: white;
+            ;
+        } */
+
+        #mainProduct {
+           
+            width: 97%;
+            margin: 0 auto;
+            position: relative;
+            z-index: 20;
+             margin-top: -250px;
+        }
+
+
+   
+
+        @media screen and (min-width:599px) {
+          .phoneTop{
+            display: none !important;
+          }
+          .headerDeskTop{
+            display:flex !important;
+          }
+          #header{
+            height: 90px;
+          }
+          #bottom{
+            height: 40%;
+            background: #232f3e
+          }
+          #header > #top{
+            height: 60%;
+            justify-content: flex-start;
+            flex-wrap: nowrap;
+          }
+          #header > #top > .search{
+            width: 100%;
+            height: 80%;
+            order: 3;
+          }
+          #header > #top > .logo{
+            order: 1;
+            height: 100%;
+          }
+          #header > #top >.deliver{
+            order: 2;
+            height: 100%;
+          }
+          #header > #top >.Lan{
+            order: 4;
+            height: 100%;
+          }
+           #header > #top >.sing{
+            order: 5;
+            height: 100%;
+            white-space: nowrap;
+           }
+           #header > #top >.order{
+            order: 6;
+            height: 100%;
+            white-space: nowrap;
+           }
+           #header > #top >.cart{
+            order: 7;
+            height: 100%;
+           }
+           .phonePO{
+            display: none;
+           }
+           
+           
+        }
+         @media screen and (max-width:781px){
+          #header > div > div{
+
+              font-size: 11px;
+            }
+            #header > #top >.cart{
+              min-width: 80px;
+              margin-left: 5px;
+            }
+            
+         }
+         @media screen and (max-width:731px) and (min-width:599px){
+
+          .placeholderSearch::placeholder{
+              opacity: 0;
+            }
+         }
+          @media screen and (max-width:646px) and (min-width:599px) {
+            
+            .cart{
+              display: none !important;
+            }
+            #header > div > div{
+
+              font-size: 11px;
+            }
+
+          }
+
+         @media screen and (max-width:600px)
+         {
+           #mainProduct{
+             margin-top: 50px;
+           }
+           
+         }
+         @media screen and (min-width:599px) and (max-width:613px)
+        {
+          #mainProduct{
+             margin-top: -100px;
+           }
+           
+        }
+

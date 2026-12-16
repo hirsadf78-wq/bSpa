@@ -1,0 +1,125 @@
+#slider {
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    position: relative;
+    /* border: 5px solid red; */
+    z-index: 1;
+
+}
+#slider > #holderBB {
+    position: absolute;
+    top: 160px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: space-between; */
+    /* border: 1px solid red; */
+    z-index: 10;
+}
+
+#slider > #holderBB > div > #left {
+    width: 20%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+#slider > #holderBB > div > #right {
+    width: 20%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+#slider > #gal {
+    width: 300%;
+    height: 100%;
+    display: flex;
+    position: relative;
+    transition: transform 0.5s ease;  
+    will-change: transform;
+}
+#slider > #gal > img {
+    width: 33.33%;
+    height: 100%;
+}
+
+#slider > #holderBB img{
+    width: 100%;
+    height: 100%;
+    /* border: 10px solid orange; */
+}
+#slider > #grad-bg {
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background:linear-gradient(to top, #e3e6e6 0%, #f4f7f7 30%, transparent 100%);
+    /* border: 1px solid red; */
+    z-index: 5;
+}
+
+  @media screen and (max-width:599px){
+    body{
+        background: white;
+    }
+    #slider{
+        top: 40px;
+        height: 550px;
+    }
+    #slider > #gal {
+        justify-content: space-evenly;
+        /* border: 1px solid red; */
+        position: absolute;
+        top: 0;
+        left: 0px;
+        align-items: center;
+    }
+    #slider > #gal >img{
+        
+        margin: 0 0px;
+        margin-left: 20px;
+        /* border: 1px solid red; */
+
+        width: 350px;
+        height: 96%;
+        border-radius: 15px;
+    }
+     /* #slider > #gal >img:first-child {
+        margin-left: 100px;
+     } */
+    #slider > #gal > .desktop{
+        display: none;
+        
+    }
+    #slider > #grad-bg {
+        display: none;
+    }
+
+    
+    
+  }
+   @media screen and (min-width:599px) and (max-width:613px)
+        {
+          #slider{
+            height: 300px;
+          }
+          #slider > #holderBB {
+            top: 80px;
+          }
+
+        }
+  @media screen and (min-width:599px) {
+        #slider > #gal >img{
+        width: 33.33%;
+    }
+    
+  }
+ 
