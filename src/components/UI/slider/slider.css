@@ -123,6 +123,8 @@
         height: 100%;
         display: flex;
         position: absolute;
+        gap: 20px;
+
         top: 0;
         left: 0;
         align-items: center;
@@ -139,7 +141,6 @@
 
     #slider > #gal > .phonePO {
         display: block;
-
         width: 380px;
         height: 96%;
         flex: 0 0 380px;
