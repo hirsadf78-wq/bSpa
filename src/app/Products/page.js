@@ -10,15 +10,16 @@ InjectStyle("/src/app/Products/page.css" , "ProductsPageCSS")
 export async function ProductsPage(){
 
     const GetProducts = await fetch("/src/mock/product.json");
-    const Product = GetProducts.json();
+    const Product = await GetProducts.json();
 
+    
     return`
         ${Header()}
 
              <div class="products-layout">
                 ${sidebar()}
                 <main class="products-content">
-                    ${ProductCard(Product[0])}
+                    ${Product.map(pr => ProductCard(pr)).join('')}
                 </main>
             </div>
 

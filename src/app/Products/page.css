@@ -1,8 +1,38 @@
-#content {
-    position: relative;
+.products-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+}
+
+.products-layout > .sidebar {
+  box-sizing: border-box;
+  width: 220px;
+  flex: 0 0 220px;
+}
+
+.products-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* در صفحهٔ باریک، سایدبار بالای محصولات می‌آید */
+@media (max-width: 700px) {
+  .products-layout {
+    flex-direction: column;
+  }
+
+  .products-layout .sidebar {
     width: 100%;
-    height: auto;
-    min-height: 0;
-    overflow: visible;
-    /* border: 20px solid black; */
+    flex-basis: auto;
+    border-right: 0;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .products-content {
+    width: 100%;
+  }
 }
