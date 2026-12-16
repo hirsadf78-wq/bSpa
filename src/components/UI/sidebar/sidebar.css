@@ -31,3 +31,34 @@
 .sidebar__item--selected {
   font-weight: bold;
 }
+.sidebar__price {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.sidebar__label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sidebar__input {
+  box-sizing: border-box;
+  width: 85px;
+  padding: 6px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.sidebar__input--rating {
+  margin-top: 8px;
+}
+
+.sidebar__filter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}

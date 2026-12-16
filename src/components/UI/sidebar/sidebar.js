@@ -5,31 +5,47 @@ export function sidebar(){
     
     return`
 <div class="sidebar">
-  <div class="sidebar__title">Department</div>
+  <div class="sidebar__title">Category</div>
 
   <ul class="sidebar__items">
-    <li class="sidebar__item">Electronics &amp; Photo</li>
-    <li class="sidebar__item sidebar__item--selected">
-      Home Cinema, TV &amp; Video
-    </li>
-    <li class="sidebar__item">AV Receivers &amp; Amplifiers</li>
-    <li class="sidebar__item">Projectors</li>
-    <li class="sidebar__item">Blu-ray Players &amp; Recorders</li>
-    <li class="sidebar__item">DVD Players &amp; Recorders</li>
-    <li class="sidebar__item">TVs</li>
-    <li class="sidebar__item">Home Cinema Systems</li>
-    <li class="sidebar__item">Speakers</li>
-    <li class="sidebar__item">Accessories</li>
+    <li class="sidebar__item">Electronics</li>
   </ul>
 
-  <div class="sidebar__title">Brands</div>
+  <div class="sidebar__title">Price</div>
 
-  <ul class="sidebar__items">
-    <li class="sidebar__item">Apple</li>
-    <li class="sidebar__item">Samsung</li>
-    <li class="sidebar__item">Xiaomi</li>
-    <li class="sidebar__item">Sony</li>
-  </ul>
+  <div class="sidebar__price">
+    <label class="sidebar__label">
+      Min
+      <input class="sidebar__input" type="number" placeholder="0">
+    </label>
+
+    <label class="sidebar__label">
+      Max
+      <input class="sidebar__input" type="number" placeholder="1000">
+    </label>
+  </div>
+
+  <div class="sidebar__title">Availability</div>
+
+  <label class="sidebar__filter">
+    <input type="checkbox">
+    <span>In-stock products</span>
+  </label>
+
+  <div class="sidebar__title">Rating</div>
+
+  <label class="sidebar__filter">
+    <input type="checkbox">
+    <span>Rating above</span>
+  </label>
+
+  <input
+    class="sidebar__input sidebar__input--rating"
+    type="number"
+    min="0"
+    max="5"
+    placeholder="5"
+  >
 </div>
     `
 }

@@ -26,7 +26,7 @@ export function ProductCard(product) {
         <h2 class="product-card__title">${product.title}</h2>
 
         <div class="product-card__rating">
-          <span>${product.rating ?? 0} stars </span>
+          <span>${product.rating} stars </span>
         </div>
 
         <div class="product-card__price">${product.price}</div>
