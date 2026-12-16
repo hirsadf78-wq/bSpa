@@ -1,0 +1,33 @@
+.sidebar {
+  width: 210px;
+  padding: 12px;
+  border-right: 1px solid #675e5e;
+  color: #111;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.sidebar__title {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.sidebar__items {
+  margin: 0 0 20px;
+  padding-left: 18px;
+  list-style: none;
+}
+
+.sidebar__item {
+  margin-bottom: 7px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.sidebar__item:hover {
+  text-decoration: underline;
+}
+
+.sidebar__item--selected {
+  font-weight: bold;
+}
