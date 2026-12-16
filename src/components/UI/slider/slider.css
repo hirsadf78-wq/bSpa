@@ -1,125 +1,191 @@
+
+/* =========================
+   MAIN SLIDER
+========================= */
+
 #slider {
     width: 100%;
     height: 550px;
-    overflow: hidden;
     position: relative;
-    /* border: 5px solid red; */
+    overflow: hidden;
     z-index: 1;
-
-}
-#slider > #holderBB {
-    position: absolute;
-    top: 160px;
-    left: 0;
-    width: 100%;
-    height: 100px;
-
-    display: flex;
-    /* align-items: center; */
-    /* justify-content: space-between; */
-    /* border: 1px solid red; */
-    z-index: 10;
+    background: #e3e6e6;
 }
 
-#slider > #holderBB > div > #left {
-    width: 20%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
+/* =========================
+   SLIDER IMAGES
+========================= */
 
-}
-
-#slider > #holderBB > div > #right {
-    width: 20%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    right: 0;
-}
 #slider > #gal {
     width: 300%;
     height: 100%;
     display: flex;
-    position: relative;
-    transition: transform 0.5s ease;  
-    will-change: transform;
-}
-#slider > #gal > img {
-    width: 33.33%;
-    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: left 0.5s ease;
+    will-change: left;
 }
 
-#slider > #holderBB img{
-    width: 100%;
+#slider > #gal > img {
+    width: 33.333%;
     height: 100%;
-    /* border: 10px solid orange; */
+    flex-shrink: 0;
+    object-fit: cover;
+    display: block;
 }
-#slider > #grad-bg {
+
+/* Mobile images are hidden on desktop */
+
+#slider > #gal > .phonePO {
+    display: none;
+}
+
+/* =========================
+   ARROW CONTROLS
+========================= */
+
+#slider > #holderBB {
     position: absolute;
-    bottom: 0px;
+    top: 35%;
     left: 0;
     width: 100%;
-    height: 200px;
-    background:linear-gradient(to top, #e3e6e6 0%, #f4f7f7 30%, transparent 100%);
-    /* border: 1px solid red; */
-    z-index: 5;
+    height: 80px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 10;
+    pointer-events: none;
 }
 
-  @media screen and (max-width:599px){
-    body{
+#slider > #holderBB > div {
+    width: 55px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+}
+
+#slider > #holderBB img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+#slider > #holderBB > div > #left,
+#slider > #holderBB > div > #right {
+    position: static;
+}
+
+/* =========================
+   BOTTOM GRADIENT
+========================= */
+
+#slider > #grad-bg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 200px;
+
+    background: linear-gradient(
+        to top,
+        #e3e6e6 0%,
+        #f4f7f7 30%,
+        transparent 100%
+    );
+
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 599px) {
+
+    #slider {
+        width: 100%;
+        height: 550px;
         background: white;
     }
-    #slider{
-        top: 40px;
-        height: 550px;
-    }
+
+    /* Mobile slider track */
+
     #slider > #gal {
-        justify-content: space-evenly;
-        /* border: 1px solid red; */
+        width: 2280px;
+        height: 100%;
+        display: flex;
         position: absolute;
         top: 0;
-        left: 0px;
+        left: 0;
         align-items: center;
+        transition: left 0.5s ease;
     }
-    #slider > #gal >img{
-        
-        margin: 0 0px;
-        margin-left: 20px;
-        /* border: 1px solid red; */
 
-        width: 350px;
+    /* Hide desktop images */
+
+    #slider > #gal > .desktop {
+        display: none;
+    }
+
+    /* Show mobile images */
+
+    #slider > #gal > .phonePO {
+        display: block;
+
+        width: 380px;
         height: 96%;
+        flex: 0 0 380px;
+
+        margin: 0;
+        padding: 0;
+
+        object-fit: cover;
         border-radius: 15px;
     }
-     /* #slider > #gal >img:first-child {
-        margin-left: 100px;
-     } */
-    #slider > #gal > .desktop{
-        display: none;
-        
+
+    /* Mobile arrows */
+
+    #slider > #holderBB {
+        top: 40%;
+        height: 65px;
     }
+
+    #slider > #holderBB > div {
+        width: 45px;
+        height: 60px;
+    }
+
+    /* Hide gradient */
+
     #slider > #grad-bg {
         display: none;
     }
+}
 
-    
-    
-  }
-   @media screen and (min-width:599px) and (max-width:613px)
-        {
-          #slider{
-            height: 300px;
-          }
-          #slider > #holderBB {
-            top: 80px;
-          }
+/* =========================
+   SMALL TABLETS
+========================= */
 
-        }
-  @media screen and (min-width:599px) {
-        #slider > #gal >img{
-        width: 33.33%;
+@media screen and (min-width: 600px) and (max-width: 800px) {
+
+    #slider {
+        height: 400px;
     }
-    
-  }
- 
+
+    #slider > #holderBB {
+        top: 35%;
+    }
+
+    #slider > #holderBB > div {
+        width: 45px;
+        height: 65px;
+    }
+}

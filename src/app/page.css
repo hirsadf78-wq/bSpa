@@ -1,5 +1,7 @@
-#content{
-            /* border: 1px solid red; */
-            position: relative;
-            height: 300px;
-         }
+#content {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+}
