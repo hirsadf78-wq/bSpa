@@ -1,0 +1,89 @@
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+.lineProduct{
+    width: 100%;
+    height: 250px;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-flow: row wrap;
+    padding: 10px;
+    background: white;
+    border-radius: 2px;
+    margin-top: 20px;
+    
+   
+}
+.lineProduct > h2{
+    width: 100%;
+    margin: 0 10px;
+    text-align: left;
+
+}
+.lineProduct >  div > div >img{
+    height: 100%; 
+     
+}
+
+.lineProduct > div > .imgBox {
+    height: 100%;
+    position: relative;
+    left: 0px;
+    transition: 0.5s;
+    /* border: 1px solid red; */
+    
+   
+}
+
+.lineProduct > div {
+    width: 100%;
+    height: 80%;
+    margin-bottom: 20px;
+    /* border: 1px solid red; */
+    margin: 0 10px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 15px;
+     overflow: hidden;
+   
+}
+.lineProduct > .botHolder{
+    /* border: 2px solid blue; */
+    height: 110px ;
+    position: relative;
+    top: -150px;
+    display: flex;
+    justify-content: space-between;
+}
+.lineProduct > .botHolder > .rightline{
+    width: 60px;
+    border-radius: 5px;
+       height: 100%;
+       background: white;
+       visibility: hidden;
+       opacity: 0;
+       transition: 0.5s;
+}
+.lineProduct > .botHolder > .rightline > img{
+    width: 100%;
+    height: 100%;
+}
+.lineProduct > .botHolder > .leftline{
+    width: 60px;
+    border-radius: 5px;
+    height: 100%;
+    background: white;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.5s;
+}
+.lineProduct >.botHolder > .leftline > img{
+    width: 100%;
+    height: 100%;
+}
+.lineProduct:hover > .botHolder > .rightline ,.lineProduct:hover > .botHolder > .leftline{visibility: visible;opacity: 1;}
+
