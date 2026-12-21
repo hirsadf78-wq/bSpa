@@ -2,7 +2,7 @@ import { initLandingPageEffects, LandingPage } from "./app/page.js";
 import { ProductsPage , initProductsEffects } from "./app/Products/page.js";
 
 const root = document.getElementById("root");
-const path = "ProductsPage";
+const path = "LandingPage";
 
 async function  routerPipeline(){
     if(path === "LandingPage"){

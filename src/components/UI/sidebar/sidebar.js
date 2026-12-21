@@ -1,6 +1,6 @@
 import { InjectStyle } from "../../../utils/InjectStyle.js"
 
-export function sidebar(){
+export function sidebar(state,ProductORG){
     InjectStyle("/src/components/UI/sidebar/sidebar.css" , "sidebar_style")
     
     return`
@@ -8,22 +8,12 @@ export function sidebar(){
   <div class="sidebar__title">Category</div>
 
   <ul class="sidebar__items">
-    <li class="sidebar__item">Electronics</li>
+    
   </ul>
 
   <div class="sidebar__title">Price</div>
 
-  <div class="sidebar__price">
-    <label class="sidebar__label">
-      Min
-      <input class="sidebar__input" type="number" placeholder="0">
-    </label>
 
-    <label class="sidebar__label">
-      Max
-      <input class="sidebar__input" type="number" placeholder="1000">
-    </label>
-  </div>
 
   <div class="sidebar__title">Availability</div>
 
@@ -35,7 +25,7 @@ export function sidebar(){
   <div class="sidebar__title">Rating</div>
 
   <label class="sidebar__filter">
-    <input type="checkbox">
+    <input type="checkbox" data-filter="inStock">
     <span>Rating above</span>
   </label>
 
