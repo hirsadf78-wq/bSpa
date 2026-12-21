@@ -1,7 +1,7 @@
 import { Footer } from "../../components/Footer/footer.js";
 import { Header } from "../../components/Header/header.js";
 import { InjectStyle } from "../../utils/InjectStyle.js";
-import { sidebar } from "../../components/UI/sidebar/sidebar.js";
+import { sidebar, useSidebarEffects } from "../../components/UI/sidebar/sidebar.js";
 import { ProductCard } from "../../components/UI/productsCards/ProducCard.js";
 import { Pagination } from "./_components/Pagination/Pagination.js";
 
@@ -18,7 +18,7 @@ export async function ProductsPage(){
 
     const state = {
             category: "",
-            Price: 100,
+            Price: 1020,
             inStock: false,
             minRating: 0,
             page: 1,
@@ -28,7 +28,7 @@ export async function ProductsPage(){
 
     function getComputedProducts(){
         let output = [...ProductORG];
-        if(state.Price) output = output.filter(p => p.price >= state.Price );
+        if(state.Price) output = output.filter(p => p.price <= state.Price );
 
             return output;
 
@@ -54,14 +54,28 @@ export async function ProductsPage(){
     `
 }
 
-function ReRender(){
+function reRenderPage(newState){
 
+    state = [...state,...newState];
+
+    filteredItems = getComputedProducts();
+
+
+    document.querySelector(".products-layout").innerHTML= `
+        ${sidebar(state)}
+                <main class="products-content">
+                    ${filteredItems.slice(0,10).map(pr => ProductCard(pr)).join('')}
+                    ${Pagination()}
+                </main>
+    `
+    
+  
 }
 
 
 
 export function initProductsEffects(){
 
-
+useSidebarEffects(reRenderPage)
 
 }
