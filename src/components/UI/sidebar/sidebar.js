@@ -13,7 +13,7 @@ export function sidebar(state){
   </ul>
 
   <div class="sidebar__title">Price
-    <input class="sidebar__inputvalue" type="number" value="${state.Price}">
+    <input class="sidebar__inputvalue" type="Number" value="100">
   </div>
 
 
@@ -45,10 +45,10 @@ export function sidebar(state){
 
 export function useSidebarEffects(onUpdateCallback){
 
-  document.querySelector(".sidebar__inputvalue").addEventListener("chang" , e => {
+  document.querySelector(".sidebar__inputvalue").addEventListener("input" , e => {
 
     
-      onUpdateCallback({Price : e.target.value})
+      onUpdateCallback({Price : Number(e.target.value)})
 
 
   })

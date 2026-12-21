@@ -7,24 +7,16 @@ import { Pagination } from "./_components/Pagination/Pagination.js";
 
 InjectStyle("/src/app/Products/page.css" , "ProductsPageCSS")
 
- let ProductORG  =  [];
+    let ProductORG  =  [];
 
-export async function ProductsPage(){
-
-    if(ProductORG.length === 0 ){
-            const GetProductsORG = await fetch("/src/mock/product.json");
-            ProductORG = await GetProductsORG.json();
-    }
-
-    const state = {
+    let state = {
             category: "",
-            Price: 1020,
+            Price: 100,
             inStock: false,
             minRating: 0,
             page: 1,
             itemsPerPage: 10
         };
-
 
     function getComputedProducts(){
         let output = [...ProductORG];
@@ -32,6 +24,13 @@ export async function ProductsPage(){
 
             return output;
 
+    }
+
+export async function ProductsPage(){
+
+    if(ProductORG.length === 0 ){
+            const GetProductsORG = await fetch("/src/mock/product.json");
+            ProductORG = await GetProductsORG.json();
     }
     
     const filteredItems = getComputedProducts();
@@ -56,9 +55,9 @@ export async function ProductsPage(){
 
 function reRenderPage(newState){
 
-    state = [...state,...newState];
+    state = {...state,...newState};
 
-    filteredItems = getComputedProducts();
+   const filteredItems = getComputedProducts();
 
 
     document.querySelector(".products-layout").innerHTML= `
@@ -68,7 +67,7 @@ function reRenderPage(newState){
                     ${Pagination()}
                 </main>
     `
-    
+    useSidebarEffects(reRenderPage);
   
 }
 
@@ -76,6 +75,6 @@ function reRenderPage(newState){
 
 export function initProductsEffects(){
 
-useSidebarEffects(reRenderPage)
+useSidebarEffects(reRenderPage);
 
 }
