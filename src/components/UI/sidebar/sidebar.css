@@ -10,6 +10,14 @@
 .sidebar__title {
   margin-bottom: 8px;
   font-weight: bold;
+  display: flex;
+  gap: 10px;
+}
+.sidebar__inputvalue{
+  border: 1px solid rgb(184, 173, 173);
+  border-radius: 5px;
+  height: 23px;
+  width: 100px;
 }
 
 .sidebar__items {

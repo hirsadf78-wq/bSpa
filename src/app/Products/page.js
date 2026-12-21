@@ -6,6 +6,7 @@ import { ProductCard } from "../../components/UI/productsCards/ProducCard.js";
 import { Pagination } from "./_components/Pagination/Pagination.js";
 
 InjectStyle("/src/app/Products/page.css" , "ProductsPageCSS")
+
  let ProductORG  =  [];
 
 export async function ProductsPage(){
@@ -17,14 +18,23 @@ export async function ProductsPage(){
 
     const state = {
             category: "",
-            minPrice: "",
-            maxPrice: "",
+            Price: 100,
             inStock: false,
             minRating: 0,
             page: 1,
             itemsPerPage: 10
         };
+
+
+    function getComputedProducts(){
+        let output = [...ProductORG];
+        if(state.Price) output = output.filter(p => p.price >= state.Price );
+
+            return output;
+
+    }
     
+    const filteredItems = getComputedProducts();
 
 
     return`
@@ -33,7 +43,7 @@ export async function ProductsPage(){
              <div class="products-layout">
                 ${sidebar(state)}
                 <main class="products-content">
-                    ${ProductORG.slice(0,10).map(pr => ProductCard(pr)).join('')}
+                    ${filteredItems.slice(0,10).map(pr => ProductCard(pr)).join('')}
                     ${Pagination()}
                 </main>
             </div>
@@ -42,6 +52,10 @@ export async function ProductsPage(){
         ${Footer()}
     
     `
+}
+
+function ReRender(){
+
 }
 
 

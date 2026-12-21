@@ -1,17 +1,20 @@
 import { InjectStyle } from "../../../utils/InjectStyle.js"
 
-export function sidebar(state,ProductORG){
+export function sidebar(state){
     InjectStyle("/src/components/UI/sidebar/sidebar.css" , "sidebar_style")
     
     return`
 <div class="sidebar">
-  <div class="sidebar__title">Category</div>
+  <div class="sidebar__title">Category
+  </div>
 
   <ul class="sidebar__items">
     
   </ul>
 
-  <div class="sidebar__title">Price</div>
+  <div class="sidebar__title">Price
+    <input class="sidebar__inputvalue" type="number" value="100">
+  </div>
 
 
 
