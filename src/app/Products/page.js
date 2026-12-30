@@ -25,7 +25,7 @@ InjectStyle("/src/app/Products/page.css" , "ProductsPageCSS")
         let output = [...ProductORG];
         if(state.Price) output = output.filter(p => p.price <= state.Price );
         if(state.search) output = output.filter(p => p.title.toLowerCase().includes(state.search.toLowerCase()));
-
+        if (state.category) output = output.filter(p => p.category === state.category);
             return output;
 
     }
@@ -38,7 +38,7 @@ export async function ProductsPage(){
     }
     
     const filteredItems = getComputedProducts();
-    
+
     mastercat = [...new Set(ProductORG.map(p => p.category))];
 
         console.log(mastercat)

@@ -70,3 +70,27 @@
   margin-bottom: 12px;
   cursor: pointer;
 }
+.sidebar__cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 20px;
+}
+
+.sidebar__cat-btn {
+  padding: 7px 14px;
+  border: 1px solid #d5d9d9;
+  border-radius: 16px;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  color: #0f1111;
+  transition: background 0.15s;
+}
+.sidebar__cat-btn:hover { background: #f0f2f2; }
+
+.sidebar__cat-btn.is-active {
+  background: #febd69;
+  border-color: #f3a847;
+  font-weight: bold;
+}
