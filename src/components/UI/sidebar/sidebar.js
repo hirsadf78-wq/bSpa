@@ -1,11 +1,14 @@
 import { InjectStyle } from "../../../utils/InjectStyle.js"
 
-export function sidebar(state){
+export function sidebar(state,mastercat){
     InjectStyle("/src/components/UI/sidebar/sidebar.css" , "sidebar_style")
     
     return`
 <div class="sidebar">
   <div class="sidebar__title">Category
+  ${mastercat.map(p => 
+    `<div>${p}</div>`
+  ).join('')}
   </div>
 
   <ul class="sidebar__items">
@@ -13,8 +16,7 @@ export function sidebar(state){
   </ul>
 
   <div class="sidebar__title">Price
-    <input class="sidebar__inputvalue" type="Number" value="100">
-  </div>
+<input class="sidebar__inputvalue" type="number" value="${state.Price}">  </div>
 
 
 

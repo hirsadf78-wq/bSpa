@@ -81,11 +81,17 @@ export function Header(){
     `
 }
 
-export function UseHeaderEffects(){
+export function UseHeaderEffects(updatecallback){
     
 UselangMEffects();
 UseBlackviewEffects();
 
+
+const input = document.querySelector(".input");
+
+input.addEventListener("input" , e => {
+    updatecallback({search : e.target.value})
+})
 
 
 }

@@ -7,7 +7,14 @@
     "category": "mobile",
     "rating": 4.5,
     "stock": 25,
-    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 2,
@@ -17,7 +24,13 @@
     "category": "mobile",
     "rating": 4.2,
     "stock": 18,
-    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 3,
@@ -27,7 +40,15 @@
     "category": "laptop",
     "rating": 4.8,
     "stock": 12,
-    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "61Yx5-N155L._SX3000_.jpg"
+    ]
   },
   {
     "id": 4,
@@ -37,7 +58,12 @@
     "category": "laptop",
     "rating": 4.7,
     "stock": 8,
-    "images": ["71agPjqADHL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg"
+    ]
   },
   {
     "id": 5,
@@ -47,7 +73,12 @@
     "category": "mobile",
     "rating": 4.6,
     "stock": 30,
-    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 6,
@@ -57,7 +88,12 @@
     "category": "accessories",
     "rating": 4.1,
     "stock": 40,
-    "images": ["71qcoYgEhzL._SX3000_.jpg", "54481.png"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg"
+    ]
   },
   {
     "id": 7,
@@ -67,7 +103,14 @@
     "category": "accessories",
     "rating": 4.3,
     "stock": 22,
-    "images": ["71ROLBmB4AL._SX3000_.jpg", "71ROLBmB4AL._SX3000_(1).jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+      "DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg",
+      "po.jpg"
+    ]
   },
   {
     "id": 8,
@@ -77,7 +120,12 @@
     "category": "accessories",
     "rating": 4.0,
     "stock": 60,
-    "images": ["81zapIRGWBL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg"
+    ]
   },
   {
     "id": 9,
@@ -87,7 +135,13 @@
     "category": "laptop",
     "rating": 4.5,
     "stock": 15,
-    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71agPjqADHL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 10,
@@ -97,7 +151,12 @@
     "category": "mobile",
     "rating": 3.9,
     "stock": 35,
-    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 11,
@@ -107,7 +166,12 @@
     "category": "gaming",
     "rating": 4.6,
     "stock": 19,
-    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+    "images": [
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "lap.jpg",
+      "kif.jpg"
+    ]
   },
   {
     "id": 12,
@@ -117,7 +181,15 @@
     "category": "laptop",
     "rating": 4.2,
     "stock": 10,
-    "images": ["71ej9uEjGJL._AC_SY200_.jpg", "71qcoYgEhzL._SX3000_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "61Yx5-N155L._SX3000_.jpg"
+    ]
   },
   {
     "id": 13,
@@ -127,7 +199,15 @@
     "category": "mobile",
     "rating": 4.9,
     "stock": 7,
-    "images": ["81qsstEtrgL._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 14,
@@ -137,7 +217,12 @@
     "category": "stationery",
     "rating": 4.3,
     "stock": 50,
-    "images": ["54481.png", "71ROLBmB4AL._SX3000_.jpg"]
+    "images": [
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "on.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 15,
@@ -147,7 +232,13 @@
     "category": "laptop",
     "rating": 4.8,
     "stock": 6,
-    "images": ["71agPjqADHL._AC_SY200_.jpg", "51IFiSD+kCL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 16,
@@ -157,7 +248,12 @@
     "category": "mobile",
     "rating": 3.8,
     "stock": 42,
-    "images": ["61Yx5-N155L._SX3000_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 17,
@@ -167,7 +263,15 @@
     "category": "accessories",
     "rating": 4.1,
     "stock": 28,
-    "images": ["71ROLBmB4AL._SX3000_.jpg", "71ROLBmB4AL._SX3000_(1).jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+      "DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg",
+      "po.jpg",
+      "gg.jpg"
+    ]
   },
   {
     "id": 18,
@@ -177,7 +281,12 @@
     "category": "laptop",
     "rating": 4.4,
     "stock": 20,
-    "images": ["71FVbHHW+AL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg"
+    ]
   },
   {
     "id": 19,
@@ -187,7 +296,12 @@
     "category": "mobile",
     "rating": 4.5,
     "stock": 14,
-    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 20,
@@ -197,7 +311,13 @@
     "category": "stationery",
     "rating": 4.2,
     "stock": 32,
-    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+    "images": [
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "on.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg",
+      "71FVbHHW+AL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 21,
@@ -207,7 +327,12 @@
     "category": "mobile",
     "rating": 4.4,
     "stock": 16,
-    "images": ["51JzwHcjh1L._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 22,
@@ -217,7 +342,15 @@
     "category": "laptop",
     "rating": 4.9,
     "stock": 5,
-    "images": ["71agPjqADHL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "61Yx5-N155L._SX3000_.jpg"
+    ]
   },
   {
     "id": 23,
@@ -227,7 +360,12 @@
     "category": "mobile",
     "rating": 4.1,
     "stock": 24,
-    "images": ["81zapIRGWBL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 24,
@@ -237,7 +375,13 @@
     "category": "accessories",
     "rating": 4.3,
     "stock": 33,
-    "images": ["71ROLBmB4AL._SX3000_.jpg", "54481.png"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+      "DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg"
+    ]
   },
   {
     "id": 25,
@@ -247,7 +391,12 @@
     "category": "stationery",
     "rating": 4.0,
     "stock": 45,
-    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+    "images": [
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "on.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 26,
@@ -257,7 +406,13 @@
     "category": "mobile",
     "rating": 3.9,
     "stock": 29,
-    "images": ["71GP1cZneBL._AC_SY200_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 27,
@@ -267,7 +422,14 @@
     "category": "laptop",
     "rating": 4.6,
     "stock": 11,
-    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71ej9uEjGJL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 28,
@@ -277,7 +439,15 @@
     "category": "gaming",
     "rating": 4.5,
     "stock": 13,
-    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71ROLBmB4AL._SX3000_.jpg"]
+    "images": [
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "lap.jpg",
+      "kif.jpg",
+      "on.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "61Yx5-N155L._SX3000_.jpg"
+    ]
   },
   {
     "id": 29,
@@ -287,7 +457,13 @@
     "category": "mobile",
     "rating": 4.3,
     "stock": 21,
-    "images": ["81qsstEtrgL._AC_SY200_.jpg", "51JzwHcjh1L._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 30,
@@ -297,7 +473,12 @@
     "category": "laptop",
     "rating": 4.4,
     "stock": 17,
-    "images": ["71FVbHHW+AL._AC_SY200_.jpg", "51IFiSD+kCL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg"
+    ]
   },
   {
     "id": 31,
@@ -307,7 +488,14 @@
     "category": "accessories",
     "rating": 4.2,
     "stock": 55,
-    "images": ["81zapIRGWBL._AC_SY200_.jpg", "71GP1cZneBL._AC_SY200_.jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+      "DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg",
+      "po.jpg"
+    ]
   },
   {
     "id": 32,
@@ -317,7 +505,13 @@
     "category": "mobile",
     "rating": 4.0,
     "stock": 38,
-    "images": ["61Yx5-N155L._SX3000_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 33,
@@ -327,7 +521,12 @@
     "category": "laptop",
     "rating": 4.5,
     "stock": 9,
-    "images": ["71ej9uEjGJL._AC_SY200_.jpg", "71agPjqADHL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg"
+    ]
   },
   {
     "id": 34,
@@ -337,7 +536,13 @@
     "category": "accessories",
     "rating": 4.1,
     "stock": 26,
-    "images": ["54481.png", "71qcoYgEhzL._SX3000_.jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg",
+      "DQC_APR_TBYB_W_SHOES_1x._SY116_CB624172947_.jpg"
+    ]
   },
   {
     "id": 35,
@@ -347,7 +552,14 @@
     "category": "mobile",
     "rating": 4.8,
     "stock": 8,
-    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81zapIRGWBL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 36,
@@ -357,7 +569,12 @@
     "category": "gaming",
     "rating": 4.6,
     "stock": 12,
-    "images": ["Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg", "71ROLBmB4AL._SX3000_.jpg"]
+    "images": [
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "lap.jpg",
+      "kif.jpg"
+    ]
   },
   {
     "id": 37,
@@ -367,7 +584,12 @@
     "category": "laptop",
     "rating": 4.7,
     "stock": 7,
-    "images": ["51IFiSD+kCL._AC_SY200_.jpg", "71FVbHHW+AL._AC_SY200_.jpg"]
+    "images": [
+      "lap.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg"
+    ]
   },
   {
     "id": 38,
@@ -377,7 +599,12 @@
     "category": "accessories",
     "rating": 4.2,
     "stock": 41,
-    "images": ["81qsstEtrgL._AC_SY200_.jpg", "61Yx5-N155L._SX3000_.jpg"]
+    "images": [
+      "kif.jpg",
+      "lap.jpg",
+      "DQC_APR_TBYB_W_TOPS_1x._SY116_CB623353881_.jpg",
+      "DQC_APR_TBYB_W_BOTTOMS_1x._SY116_CB624172947_.jpg"
+    ]
   },
   {
     "id": 39,
@@ -387,7 +614,13 @@
     "category": "stationery",
     "rating": 4.5,
     "stock": 18,
-    "images": ["54481.png", "71ROLBmB4AL._SX3000_.jpg"]
+    "images": [
+      "Fuji_SingleImageCard_BTS_SH26_1x._SY304_CB788455970_.jpg",
+      "on.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg",
+      "71FVbHHW+AL._AC_SY200_.jpg"
+    ]
   },
   {
     "id": 40,
@@ -397,6 +630,14 @@
     "category": "mobile",
     "rating": 4.9,
     "stock": 4,
-    "images": ["71GP1cZneBL._AC_SY200_.jpg", "81qsstEtrgL._AC_SY200_.jpg"]
+    "images": [
+      "51IFiSD+kCL._AC_SY200_.jpg",
+      "Fuji_Gaming_SingleImageCard_C-1._SY304_CB762596570_.jpg",
+      "51JzwHcjh1L._AC_SY200_.jpg",
+      "71GP1cZneBL._AC_SY200_.jpg",
+      "71ej9uEjJGL._AC_SY200_.jpg",
+      "81zaplRGWBL._AC_SY200_.jpg",
+      "71agPjqADHL._AC_SY200_.jpg"
+    ]
   }
 ]
